@@ -32,15 +32,20 @@
             An interactive Julia simulation of a simple random walk on a Tutte Embedding of a Spanning-Tree-Weighted Random Planar Map with Disk Topology,
             along with the lattice walk which encodes the map via the Mullin bijection. The simple random walk probably converges to Liouville Brownian motion.
         </p>
-        <iframe id="tutte-viewer" title="Interactive Tutte embedding and encoding walk" allowfullscreen
+        <div style="position:relative">
+            <div id="tutte-loading" role="status" style="position:absolute;inset:35% 0 auto;text-align:center;pointer-events:none">Loading the interactive map…</div>
+            <iframe id="tutte-viewer" title="Interactive Tutte embedding and encoding walk" allowfullscreen
                 style="display:block;width:100%;max-width:600px;height:520px;margin:0 auto 2rem;border:0"></iframe>
+        </div>
         <script>
             const viewer = document.getElementById('tutte-viewer');
             window.addEventListener('message', event => {
                 if (event.source !== viewer.contentWindow || event.origin !== location.origin) return;
                 const height = event.data?.tutteHeight;
-                if (Number.isFinite(height) && height > 0 && height < 2000)
+                if (Number.isFinite(height) && height > 0 && height < 2000) {
                     viewer.style.height = Math.ceil(height) + 'px';
+                    document.getElementById('tutte-loading').hidden = true;
+                }
             });
         </script>
         <script src="js/tutte-viewer.js"></script>

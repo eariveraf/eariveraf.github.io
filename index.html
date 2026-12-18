@@ -16,11 +16,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=math-link">
+    <link rel="stylesheet" href="css/style.css?v=simulations">
     <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
 </head>
 <body>
     <h1>Enrique Rivera Ferraiuoli</h1>
+    <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="simulations.html">Simulations</a>
+    </nav>
     <div class="main-container">
         <div class="intro-container">
             <p>Hello! I'm a second-year math PhD student at NYU interested in probability and random geometry. Previously, I studied mathematics with computer science at MIT.
@@ -29,9 +33,6 @@
         </div>
         <img src="images/me.jpg" alt="A photo of Enrique Rivera Ferraiuoli" class="profile-image">
     </div>
-    <section class="projects-container">
-        <h2>Graduate Projects</h2>
-    </section>
     <div class="projects-container">
         <h2>Undergraduate Projects</h2>
         <h3>Research</h3>
@@ -49,14 +50,6 @@
             <strong><a href="104.pdf">The Anisotropic Isoperimetric Inequality</a></strong><br>
             An exposition of the optimal transport approach to the anisotropic isoperimetric inequality.
         </p>
-        <h3 id="simulations">Simulations</h3>
-        <p>
-            <strong><a href="https://github.com/eariveraf/regularized-ot">Schrödinger Bridges on the Flat Torus</a></strong><br>
-            A Julia simulation of the time marginals and three sample trajectories of a Schrödinger bridge, which arises as an entropic regularization of optimal transport.
-        </p>
-        <img src="images/torus-transport.gif" width="600" height="400"
-             style="display: block; max-width: 100%; height: auto; margin: 0 auto;"
-             alt="Animated heatmap on the flat torus with Brownian bridges in red, blue, and green.">
     </div>
     <script src="js/main.js"></script>
 </body>

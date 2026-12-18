@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-41CS53N0EQ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-41CS53N0EQ');
+    </script>   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulations · Enrique Rivera Ferraiuoli</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=simulations">
+
+</head>
+<body>
+    <h1>Enrique Rivera Ferraiuoli</h1>
+    <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="simulations.html" aria-current="page">Simulations</a>
+    </nav>
+    <main class="projects-container">
+        <h2>Simulations</h2>
+        <p id="tutte">
+            <strong><a href="https://github.com/eariveraf/tutte-embedding">Random Walk on a Random Planar Map</a></strong><br>
+            An interactive Julia simulation of a simple random walk on a Tutte Embedding of a Spanning-Tree-Weighted Random Planar Map with Disk Topology,
+            along with the lattice walk which encodes the map via the Mullin bijection. The simple random walk probably converges to Liouville Brownian motion.
+        </p>
+        <iframe id="tutte-viewer" title="Interactive Tutte embedding and encoding walk" allowfullscreen
+                style="display:block;width:100%;max-width:600px;height:520px;margin:0 auto 2rem;border:0"></iframe>
+        <script>
+            const viewer = document.getElementById('tutte-viewer');
+            window.addEventListener('message', event => {
+                if (event.source !== viewer.contentWindow || event.origin !== location.origin) return;
+                const height = event.data?.tutteHeight;
+                if (Number.isFinite(height) && height > 0 && height < 2000)
+                    viewer.style.height = Math.ceil(height) + 'px';
+            });
+        </script>
+        <script src="js/tutte-viewer.js"></script>
+        <p id="torus">
+            <strong><a href="https://github.com/eariveraf/regularized-ot">Schrödinger Bridges on the Flat Torus</a></strong><br>
+            A Julia simulation of the time marginals and three sample trajectories of a Schrödinger bridge, which arises as an entropic regularization of optimal transport.
+        </p>
+        <img src="images/torus-transport.gif" width="600" height="400"
+             style="display: block; max-width: 100%; height: auto; margin: 0 auto;"
+             alt="Animated heatmap on the flat torus with Brownian bridges in red, blue, and green.">
+    </main>
+</body>
+</html>

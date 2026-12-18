@@ -16,22 +16,47 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=math-link">
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
 </head>
 <body>
     <h1>Enrique Rivera Ferraiuoli</h1>
     <div class="main-container">
         <div class="intro-container">
-            <p>Hello! I'm a second year PhD student at NYU interested in Probability Theory. Previously, I studied math with computer science at MIT.</p>
+            <p>Hello! I'm a second-year math PhD student at NYU interested in probability and random geometry. Previously, I studied mathematics with computer science at MIT.
+            </p>
             <p>You can reach me at ear9717 at nyu dot edu.</p>
         </div>
         <img src="images/me.jpg" alt="A photo of Enrique Rivera Ferraiuoli" class="profile-image">
     </div>
+    <section class="projects-container">
+        <h2>Graduate Projects</h2>
+    </section>
     <div class="projects-container">
-        <h2>Projects</h2>
-        <p>Introductory notes on the Schramm Loewner evolution <a href="676.pdf">[view pdf]</a></p>
-        <p>Summary of a paper on the anisotropic isoperimetric inequality <a href="104.pdf">[view pdf]</a></p>
-        <p>SPUR project on U(1) lattice gauge theory and random height functions <a href="spur.pdf">[view pdf]</a></p>
+        <h2>Undergraduate Projects</h2>
+        <h3>Research</h3>
+        <p>
+            <strong><a href="spur.pdf">On Height Functions and 3D \(\boldsymbol{U(1)}\) Lattice Gauge Theory</a></strong><br>
+            Joint with Ron Nissim · MIT SPUR<br>
+            We study the duality between lattice gauge theory and random height functions, and prove that percolation occurs almost surely for certain level sets.
+        </p>
+        <h3>Expository Writing</h3>
+        <p>
+            <strong><a href="676.pdf">A Brief Introduction to the Schramm–Loewner Evolution</a></strong><br>
+            An exposition of the basic properties of SLE.
+        </p>
+        <p>
+            <strong><a href="104.pdf">The Anisotropic Isoperimetric Inequality</a></strong><br>
+            An exposition of the optimal transport approach to the anisotropic isoperimetric inequality.
+        </p>
+        <h3 id="simulations">Simulations</h3>
+        <p>
+            <strong><a href="https://github.com/eariveraf/regularized-ot">Schrödinger Bridges on the Flat Torus</a></strong><br>
+            A Julia simulation of the time marginals and three sample trajectories of a Schrödinger bridge, which arises as an entropic regularization of optimal transport.
+        </p>
+        <img src="images/torus-transport.gif" width="600" height="400"
+             style="display: block; max-width: 100%; height: auto; margin: 0 auto;"
+             alt="Animated heatmap on the flat torus with Brownian bridges in red, blue, and green.">
     </div>
     <script src="js/main.js"></script>
 </body>

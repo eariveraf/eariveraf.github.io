@@ -57,20 +57,22 @@ a:has(mjx-container) {
 
 nav {
     display: flex;
-    gap: 1.5rem;
+    gap: 1rem;
     margin: .6rem 0 1rem;
-    border-bottom: 1px solid #ddd;
 }
 nav a {
     padding: .35rem 0;
     color: inherit;
     text-decoration: none;
-    border-bottom: 2px solid transparent;
 }
-nav a:hover, nav a[aria-current="page"] {
-    border-bottom-color: currentColor;
+nav a:hover {
+    text-decoration: underline;
 }
 nav a[aria-current="page"] { font-weight: 700; }
 @media (max-width: 640px) {
     nav { justify-content: center; }
+}
+
+#graduate-projects {
+    margin-bottom: 1rem;
 }
